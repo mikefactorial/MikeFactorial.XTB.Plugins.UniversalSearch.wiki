@@ -1,5 +1,7 @@
 Description:
-Global Search tool will allow you to search all entities in Dynamics 365 for a specific value or perform a wildcard search against all or specific entities in Dynamics 365:
+Universal Search tool will allow you to search all entities in Dynamics 365 for a specific value or perform a wildcard search against all or specific entities in Dynamics 365:
+
+![](https://github.com/mikefactorial/MikeFactorial.XTB.Plugins.UniversalSearch/blob/master/Images/Screenshot.png)
 
 1. To Search for an exact value enter the value in the search bar and click search (e.g. Michael Ochs)
 2. To perform a wildcard search use an asterisk in your search term (e.g. Mi*Ochs)
