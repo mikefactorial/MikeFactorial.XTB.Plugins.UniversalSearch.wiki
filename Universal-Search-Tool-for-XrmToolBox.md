@@ -1,4 +1,3 @@
-Description:
 Universal Search tool will allow you to search all entities in Dynamics 365 for a specific value or perform a wildcard search against all or specific entities in Dynamics 365:
 
 ![](https://github.com/mikefactorial/MikeFactorial.XTB.Plugins.UniversalSearch/blob/master/Images/Screenshot.png)
