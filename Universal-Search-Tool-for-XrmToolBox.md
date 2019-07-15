@@ -5,6 +5,7 @@ Universal Search tool will allow you to search all entities in Dynamics 365 for 
 1. To Search for an exact value enter the value in the search bar and click search (e.g. Michael Ochs)
 2. To perform a wildcard search use an asterisk in your search term (e.g. Mi*Ochs)
 3. To perform a case sensitive search select the "Match Case" checkbox. NOTE: Case sensitive searches can be slower than regular searches.
+4. To search picklist or lookup text values (rather than the unique identifier value that is stored in the database) select the Search Picklist Text or Search Lookup Text checkboxes. NOTE: These types of searches require querying of additional metadata and data in Dynamics which can slow down your searches.
 
 The tool can infer the types of fields to search based on the search criteria entered. For example.
 1. If you enter a value that can be converted to GUID (ID in Dynamics) then Lookups, Keys, Owners and Customer fields will be searched for the specific GUID in addition to search text fields for the value.
